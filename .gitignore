@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Private vaults, books & generated caches
+vault/
+libros/
+_tmp/
+reportes/
+*.pdf
+*.djvu
+*.sqlite
+*.sqlite3
+*.mp4
+
+# Python & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Lean / Julia local envs
+lean_env/
+julia_env/
+.lake/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
